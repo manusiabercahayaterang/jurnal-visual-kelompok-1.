@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentasi Seni 3D - TKJ Adiwiyata Kelompok 1</title>
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Memanggil CSS Terpisah -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-cyber"></div>
+
+    <!-- ELEMEN MELAYANG BACKGROUND (TKJ + ADIWIYATA + SENI 3D) -->
+    <div class="floating-bg-icons">
+        <i class="fa-solid fa-microchip float-icon"></i>
+        <i class="fa-solid fa-leaf float-icon"></i>
+        <i class="fa-solid fa-cube float-icon"></i>
+        <i class="fa-solid fa-palette float-icon"></i>
+        <i class="fa-solid fa-network-wired float-icon"></i>
+        <i class="fa-solid fa-tree float-icon"></i>
+    </div>
+
+    <div class="slide-container">
+        
+        <!-- HALAMAN 1: PEMBUKAAN -->
+        <div class="slide active" id="slide-1">
+            <div class="hero-section">
+                <div class="theme-badges-group">
+                    <span class="badge-item"><i class="fa-solid fa-microchip"></i> TKJ</span>
+                    <span class="badge-item"><i class="fa-solid fa-leaf"></i> ADIWIYATA</span>
+                    <span class="badge-item"><i class="fa-solid fa-cube"></i> KARYA SENI 3D</span>
+                </div>
+                
+                <h1 class="welcome-wrapper title-green">
+                    <span id="typewriter"></span><span class="cursor">|</span>
+                </h1>
+                
+                <p class="subtitle">Instalasi Karya Seni 3D "Pohon Kabel & Part PC" Berbasis Teknologi Jaringan & Kepedulian Lingkungan</p>
+                <button class="btn-start" onclick="changeSlide(1)">START PRESENTASI <i class="fa-solid fa-play"></i></button>
+            </div>
+        </div>
+
+        <!-- HALAMAN 2: LATAR BELAKANG & FILOSOFI -->
+        <div class="slide" id="slide-2">
+            <h2 class="title-green"><i class="fa-solid fa-leaf"></i> Latar Belakang & Filosofi</h2>
+            <p style="margin-top: 5px; color: #a7f3d0; font-size: 0.95rem;">Transformasi Limbah Elektronik TKJ Menjadi Karya Seni 3D Bernilai Estetika</p>
+            
+            <div class="content-scroll">
+                <div class="card" style="margin-bottom: 15px;">
+                    <h3><i class="fa-solid fa-network-wired" style="color:#4ade80;"></i> Sinergi Komponen TKJ & Alam</h3>
+                    <p class="text-long">
+                        Praktik jurusan Teknik Komputer dan Jaringan (TKJ) menghasilkan limbah perangkat keras seperti kabel UTP bekas, potongan PCB, keping RAM, dan konektor RJ45. Melalui program Adiwiyata, Kelompok 1 mengolah limbah keras tersebut menjadi instalasi seni 3D berbentuk pohon.
+                    </p>
+                </div>
+                
+                <div class="card">
+                    <h3><i class="fa-solid fa-tree" style="color:#4ade80;"></i> Filosofi Pohon Kabel & Part PC</h3>
+                    <p class="text-long">
+                        Bentuk pohon melambangkan kehidupan dan kelestarian alam. Lilitan kabel jaringan yang membentuk batang dan akar menyimbolkan konektivitas teknologi, sementara komponen IC dan daun pada ranting melambangkan harmoni antara kemajuan IT dan penghijauan lingkungan.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- HALAMAN 3: DAMPAK & MANFAAT PROYEK -->
+        <div class="slide" id="slide-3">
+            <h2 class="title-green"><i class="fa-solid fa-recycle"></i> Dampak & Manfaat Proyek</h2>
+            <p style="margin-top: 5px; color: #a7f3d0; font-size: 0.95rem;">Kontribusi Nyata Terhadap Lingkungan Sekolah & Edukasi Teknologi</p>
+
+            <div class="content-scroll">
+                <div class="grid-2">
+                    <div class="card">
+                        <h3><i class="fa-solid fa-trash-can-arrow-up" style="color:#4ade80;"></i> Reduksi Limbah E-Waste</h3>
+                        <p class="text-long">
+                            Mengurangi penumpukan komponen komputer rusak di bengkel TKJ (seperti kabel UTP bekas, PCB, dan konektor) agar tidak mencemari tanah dan air.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <h3><i class="fa-solid fa-lightbulb" style="color:#4ade80;"></i> Nilai Edukasi & Estetika</h3>
+                        <p class="text-long">
+                            Mengubah limbah keras menjadi pajangan seni 3D yang memperindah ruang kelas sekaligus mengampanyekan gerakan sekolah Adiwiyata.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HALAMAN 4: KARYA SENI 3D POHON E-WASTE -->
+        <div class="slide" id="slide-4">
+            <h2 class="title-green"><i class="fa-solid fa-cube"></i> Karya Seni 3D Pohon E-Waste</h2>
+            <p style="margin-top: 5px; color: #a7f3d0; font-size: 0.95rem;">Hasil Akhir Instalasi Pohon Kabel dan Komponen PC</p>
+
+            <div class="content-scroll">
+                <div class="card" style="text-align: center;">
+                    <img src="images/karya-pohon.jpg" data-name="karya-pohon" class="card-img auto-img" style="height: 250px; object-fit: contain; background: rgba(0,0,0,0.35);" alt="Karya Seni 3D Pohon Kabel">
+                    <h3 style="margin-top: 10px;"><i class="fa-solid fa-tree" style="color:#4ade80; font-size: 0.95rem;"></i> Instalasi 3D "Pohon Kabel & Part PC"</h3>
+                    <p class="text-long" style="margin-top: 8px;">
+                        Karya seni tiga dimensi (panjang, lebar, dan tinggi) yang memanfaatkan lilitan kabel UTP sebagai struktur utama batang dan akar pohon, dipadukan dengan komponen elektronik bekas (chipset, konektor USB/RJ45, serta ornamen daun hijau) pada bagian tajuk rantingnya.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- HALAMAN 5: SKETSA DESAIN KARYA -->
+        <div class="slide" id="slide-5">
+            <h2 class="title-green"><i class="fa-solid fa-compass-drafting"></i> Sketsa Desain Karya</h2>
+            <p style="margin-top: 5px; color: #a7f3d0; font-size: 0.95rem;">Rancangan Visual Awal & Analisis Elemen Sketsa Pohon Kabel</p>
+
+            <div class="content-scroll">
+                <div class="grid-2" style="align-items: start;">
+                    <!-- Kolom Kiri: Gambar Sketsa -->
+                    <div class="card">
+                        <img src="images/sketsa-pohon.PNG" data-name="sketsa-pohon" class="card-img auto-img" style="height: 255px; object-fit: contain; background: rgba(255,255,255,0.05);" alt="Sketsa Desain Pohon Kabel & Part PC">
+                        <h3><i class="fa-solid fa-pencil" style="color:#4ade80; font-size: 0.9rem;"></i> Sketsa Pohon Kabel & Part PC</h3>
+                        <p class="text-long" style="margin-bottom: 0;">Rancangan awal sebelum proses perakitan fisik dimulai.</p>
+                    </div>
+
+                    <!-- Kolom Kanan: Penjelasan Sketsa -->
+                    <div class="card">
+                        <h3 style="margin-bottom: 12px;"><i class="fa-solid fa-magnifying-glass-chart" style="color:#4ade80; font-size: 0.9rem;"></i> Penjelasan Detail Sketsa</h3>
+                        <div class="timeline">
+                            <div class="timeline-item" style="margin-bottom: 12px;">
+                                <h4 style="color: #4ade80; font-size: 0.9rem;">Dudukan & Akar Penopang</h4>
+                                <p class="text-long" style="margin-bottom: 0;">Bagian dasar dirancang melingkar dengan jalinan kabel menyebar menyerupai akar pohon agar struktur 3D berdiri kokoh dan seimbang.</p>
+                            </div>
+                            <div class="timeline-item" style="margin-bottom: 12px;">
+                                <h4 style="color: #4ade80; font-size: 0.9rem;">Alur Lilitan Batang</h4>
+                                <p class="text-long" style="margin-bottom: 0;">Garis lengkung pada sketsa menggambarkan pilinan kabel UTP yang bertekstur dinamis menyerupai serat kayu alami.</p>
+                            </div>
+                            <div class="timeline-item" style="margin-bottom: 0;">
+                                <h4 style="color: #4ade80; font-size: 0.9rem;">Komposisi Ranting, Daun & Part PC</h4>
+                                <p class="text-long" style="margin-bottom: 0;">Cabang atas memadukan bentuk daun hijau dengan komponen elektronik seperti konektor USB/RJ45 dan IC sebagai identitas jurusan TKJ.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HALAMAN 6: DIMENSI & UKURAN KARYA (SLIDE BARU) -->
+        <div class="slide" id="slide-6">
+            <h2 class="title-green"><i class="fa-solid fa-ruler-combined"></i> Dimensi & Ukuran Karya</h2>
+            <p style="margin-top: 5px; color: #a7f3d0; font-size: 0.95rem;">Spesifikasi Ukuran Instalasi 3D & Perbandingan Skala</p>
+
+            <div class="content-scroll">
+                <div class="grid-2" style="align-items: start;">
+                    <!-- Kolom Kiri: Gambar Dimensi / Ukuran -->
+                    <div class="card">
+                        <img src="images/ukuran-pohon.png" data-name="ukuran-pohon" class="card-img auto-img" style="height: 265px; object-fit: contain; background: #ffffff; padding: 8px;" alt="Dimensi dan Ukuran Pohon Kabel">
+                        <h3><i class="fa-solid fa-up-right-and-down-left-from-center" style="color:#4ade80; font-size: 0.9rem;"></i> Diagram Skala Karya</h3>
+                        <p class="text-long" style="margin-bottom: 0;">Perbandingan proporsi tinggi dan lebar karya terhadap laptop Lenovo ThinkPad P51.</p>
+                    </div>
+
+                    <!-- Kolom Kanan: Rincian Ukuran -->
+                    <div class="card">
+                        <h3 style="margin-bottom: 12px;"><i class="fa-solid fa-list-check" style="color:#4ade80; font-size: 0.9rem;"></i> Detail Spesifikasi Ukuran</h3>
+                        <div class="timeline">
+                            <div class="timeline-item" style="margin-bottom: 12px;">
+                                <h4 style="color: #4ade80; font-size: 0.9rem;">Tinggi Total (± 25,2 cm)</h4>
+                                <p class="text-long" style="margin-bottom: 0;">Diukur dari dasar tatakan kayu hingga ujung daun tertinggi, setara dengan tinggi laptop Lenovo ThinkPad P51 (± 25,2 cm).</p>
+                            </div>
+                            <div class="timeline-item" style="margin-bottom: 12px;">
+                                <h4 style="color: #4ade80; font-size: 0.9rem;">Panjang & Lebar Tajuk (± 38 cm × 22 cm)</h4>
+                                <p class="text-long" style="margin-bottom: 0;">Bentang maksimal ranting ke samping mencapai ± 38 cm (hampir sepanjang bodi ThinkPad P51 ± 37,7 cm) dengan kedalaman lebar ± 22 cm.</p>
+                            </div>
+                            <div class="timeline-item" style="margin-bottom: 0;">
+                                <h4 style="color: #4ade80; font-size: 0.9rem;">Tatakan Kayu (Ø ± 14 cm × T ± 2,5 cm)</h4>
+                                <p class="text-long" style="margin-bottom: 0;">Menggunakan alas kayu berbentuk lingkaran berdiameter ± 14 cm dengan ketebalan ± 2,5 cm sebagai penopang utama.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HALAMAN 7: BAHAN DAN ALAT KERJANYA -->
+        <div class="slide" id="slide-7">
+            <h2 class="title-green"><i class="fa-solid fa-toolbox"></i> Alat & Bahan Proyek</h2>
+            <p style="margin-top: 5px; color: #a7f3d0; font-size: 0.95rem;">Peralatan Kerja TKJ dan Material Limbah Elektronik yang Digunakan</p>
+
+            <div class="content-scroll">
+                <div class="grid-2">
+                    <div class="card">
+                        <h3><i class="fa-solid fa-microchip" style="color:#4ade80;"></i> Bahan Utama (Limbah E-Waste)</h3>
+                        <ul class="custom-list">
+                            <li>Kabel UTP / kabel jaringan bekas (batang & akar)</li>
+                            <li>Komponen IC, chipset, dan keping RAM rusak</li>
+                            <li>Konektor RJ45 & port USB bekas</li>
+                            <li>Kawat penyangga dalam & alas dudukan pohon</li>
+                            <li>Ornamen daun hijau buatan (ramah lingkungan)</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3><i class="fa-solid fa-screwdriver-wrench" style="color:#4ade80;"></i> Peralatan Kerja</h3>
+                        <ul class="custom-list">
+                            <li>Tang potong & tang kombinasi</li>
+                            <li>Lem tembak & isi lem</li>
+                            <li>Cutter / pengupas kabel</li>
+                            <li>Kuas & cat pelapis</li>
+                            <li>Alat tulis & kertas gambar untuk sketsa desain</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HALAMAN 8: LANGKAH-LANGKAH PEMBUATANNYA -->
+        <div class="slide" id="slide-8">
+            <h2 class="title-green"><i class="fa-solid fa-hammer"></i> Proses Pembuatan Karya 3D</h2>
+            <p style="margin-top: 5px; color: #a7f3d0; font-size: 0.95rem;">Dokumentasi Pengerjaan & Tahapan Perakitan Pohon E-Waste</p>
+
+            <div class="content-scroll">
+                <div class="grid-2" style="align-items: start;">
+                    <!-- Kolom Kiri: 1 Gambar Pembuatan -->
+                    <div class="card">
+                        <img src="images/proses-pembuatan.jpg" data-name="proses-pembuatan" class="card-img auto-img" style="height: 250px; object-fit: cover;" alt="Proses Pembuatan Karya 3D">
+                        <h3><i class="fa-solid fa-camera" style="color:#4ade80; font-size: 0.9rem;"></i> Dokumentasi Perakitan</h3>
+                        <p class="text-long">Proses melilitkan kabel UTP bekas membentuk batang pohon dan pemasangan komponen PC pada ranting.</p>
+                    </div>
+
+                    <!-- Kolom Kanan: Teks Langkah-Langkah Pembuatan -->
+                    <div class="card">
+                        <h3 style="margin-bottom: 12px;"><i class="fa-solid fa-list-ol" style="color:#4ade80; font-size: 0.9rem;"></i> Langkah-Langkah Pembuatan</h3>
+                        <div class="timeline">
+                            <div class="timeline-item" style="margin-bottom: 12px;">
+                                <h4 style="color: #4ade80; font-size: 0.9rem;">1. Persiapan Alat & Bahan</h4>
+                                <p class="text-long" style="margin-bottom: 0;">Mengumpulkan kabel UTP bekas, part PC rusak (IC, RAM, konektor), kawat rangka, lem tembak, tang potong, dan alas dudukan.</p>
+                            </div>
+                            <div class="timeline-item" style="margin-bottom: 12px;">
+                                <h4 style="color: #4ade80; font-size: 0.9rem;">2. Pembentukan Rangka & Akar</h4>
+                                <p class="text-long" style="margin-bottom: 0;">Menyatukan dan memilin bundelan kabel secara kuat untuk membentuk struktur akar yang menopang kokoh dan batang utama pohon.</p>
+                            </div>
+                            <div class="timeline-item" style="margin-bottom: 12px;">
+                                <h4 style="color: #4ade80; font-size: 0.9rem;">3. Percabangan Ranting</h4>
+                                <p class="text-long" style="margin-bottom: 0;">Memisahkan helai-helai kabel di bagian atas menjadi beberapa cabang ranting yang proporsional.</p>
+                            </div>
+                            <div class="timeline-item" style="margin-bottom: 0;">
+                                <h4 style="color: #4ade80; font-size: 0.9rem;">4. Pemasangan Ornamen & Finishing</h4>
+                                <p class="text-long" style="margin-bottom: 0;">Menempelkan komponen PC serta ornamen daun pada ujung ranting, lalu merapikan dudukan agar karya berdiri seimbang.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HALAMAN 9: EVALUASI -->
+        <div class="slide" id="slide-9">
+            <h2 class="title-green"><i class="fa-solid fa-clipboard-check"></i> Evaluasi, Kendala & Solusi</h2>
+            <p style="margin-top: 5px; color: #a7f3d0; font-size: 0.95rem;">Tantangan Selama Proses Perakitan dan Cara Mengatasinya</p>
+
+            <div class="content-scroll">
+                <div class="grid-2">
+                    <div class="card">
+                        <h3><i class="fa-solid fa-triangle-exclamation" style="color:#4ade80;"></i> Kendala di Lapangan</h3>
+                        <p class="text-long">
+                            <strong>1. Keseimbangan Struktur:</strong> Kabel UTP yang lentur membuat batang pohon mudah miring saat diberi beban komponen PC di bagian atas.<br><br>
+                            <strong>2. Daya Rekat Komponen:</strong> Permukaan komponen IC dan PCB yang licin sulit menempel kuat pada lilitan kabel.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <h3><i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> Solusi yang Diterapkan</h3>
+                        <p class="text-long">
+                            <strong>1. Rangka Kawat Inti & Akar Melebar:</strong> Menambahkan kawat tebal di dalam pilinan batang serta melebarkan cabang akar pada alas dudukan.<br><br>
+                            <strong>2. Pengikatan & Lem Ganda:</strong> Mengikat titik ranting menggunakan kawat halus terlebih dahulu sebelum direkatkan dengan lem tembak.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HALAMAN 10: TIM KREATIF KELOMPOK 1 -->
+        <div class="slide" id="slide-10">
+            <h2 class="title-green"><i class="fa-solid fa-users"></i> Tim Kreatif Kelompok 1</h2>
+            <p style="margin-top: 5px; color: #a7f3d0; font-size: 0.95rem;">Kolaborasi Siswa Jurusan Teknik Komputer dan Jaringan</p>
+
+            <div class="content-scroll">
+                <div class="grid-2">
+                    <div class="card">
+                        <h3><i class="fa-solid fa-crown" style="color:#4ade80;"></i> Rio</h3>
+                        <span class="role-tag">Leader</span>
+                        <p class="text-long" style="margin-top: 10px;">Memimpin jalannya kelompok serta mengoordinasikan seluruh tugas proyek.</p>
+                    </div>
+                    <div class="card">
+                        <h3><i class="fa-solid fa-code" style="color:#4ade80;"></i> Maulana</h3>
+                        <span class="role-tag">Website Maker</span>
+                        <p class="text-long" style="margin-top: 10px;">Bertanggung jawab membangun dan mendesain website presentasi interaktif.</p>
+                    </div>
+                    <div class="card">
+                        <h3><i class="fa-solid fa-file-powerpoint" style="color:#4ade80;"></i> Hero</h3>
+                        <span class="role-tag">PPT Maker</span>
+                        <p class="text-long" style="margin-top: 10px;">Menyusun dan merancang materi presentasi pendukung.</p>
+                    </div>
+                    <div class="card">
+                        <h3><i class="fa-solid fa-user" style="color:#4ade80;"></i> Laurin</h3>
+                        <span class="role-tag">Member</span>
+                        <p class="text-long" style="margin-top: 10px;">Aktif membantu kelancaran pengerjaan proyek seni 3D dan materi.</p>
+                    </div>
+                    <div class="card">
+                        <h3><i class="fa-solid fa-user" style="color:#4ade80;"></i> Zaskia</h3>
+                        <span class="role-tag">Member</span>
+                        <p class="text-long" style="margin-top: 10px;">Aktif membantu kelancaran pengerjaan proyek seni 3D dan materi.</p>
+                    </div>
+                    <div class="card">
+                        <h3><i class="fa-solid fa-user" style="color:#4ade80;"></i> Dea</h3>
+                        <span class="role-tag">Member</span>
+                        <p class="text-long" style="margin-top: 10px;">Aktif membantu kelancaran pengerjaan proyek seni 3D dan materi.</p>
+                    </div>
+                    <div class="card">
+                        <h3><i class="fa-solid fa-user" style="color:#4ade80;"></i> Azka</h3>
+                        <span class="role-tag">Member</span>
+                        <p class="text-long" style="margin-top: 10px;">Aktif membantu kelancaran pengerjaan proyek seni 3D dan materi.</p>
+                    </div>
+                    <div class="card">
+                        <h3><i class="fa-solid fa-user" style="color:#4ade80;"></i> Saeful</h3>
+                        <span class="role-tag">Member</span>
+                        <p class="text-long" style="margin-top: 10px;">Aktif membantu kelancaran pengerjaan proyek seni 3D dan materi.</p>
+                    </div>
+                    <div class="card" style="grid-column: span 2;">
+                        <h3><i class="fa-solid fa-user" style="color:#4ade80;"></i> Erdandi</h3>
+                        <span class="role-tag">Member</span>
+                        <p class="text-long" style="margin-top: 10px;">Aktif membantu kelancaran pengerjaan proyek seni 3D dan materi.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HALAMAN 11: PENUTUP -->
+        <div class="slide" id="slide-11">
+            <div class="hero-section">
+                <h1 class="title-green" style="font-size: 2.2rem; margin-bottom: 15px;">TERIMA KASIH!</h1>
+                <p class="subtitle" style="margin-bottom: 25px;">"Teknologi Mengembangkan Masa Depan, Seni 3D & Adiwiyata Menjaga Keindahannya."</p>
+                <button class="nav-btn" onclick="goToSlide(0)" style="padding: 12px 30px;"><i class="fa-solid fa-rotate-left"></i> Kembali ke Awal</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- NAVIGATION BAR -->
+    <div class="nav-bar">
+        <button class="nav-btn" id="prevBtn" onclick="changeSlide(-1)"><i class="fa-solid fa-chevron-left"></i> Kembali</button>
+        <span class="page-indicator" id="pageIndicator">Halaman 1 / 11</span>
+        <button class="nav-btn" id="nextBtn" onclick="changeSlide(1)">Lanjut <i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Script Otomatis Cek Ekstensi Gambar (.jpg / .png / .jpeg) -->
+    <script>
+        document.querySelectorAll('.auto-img').forEach(img => {
+            const exts = ['png', 'jpeg', 'webp', 'JPG', 'PNG'];
+            let i = 0;
+            img.onerror = function() {
+                if (i < exts.length) {
+                    this.src = `images/${this.dataset.name}.${exts[i++]}`;
+                }
+            };
+        });
+    </script>
+
+    <!-- Memanggil JavaScript Terpisah -->
+    <script src="script.js"></script>
+</body>
+</html>
